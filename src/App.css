@@ -1,0 +1,246 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Main application container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  border: 1px solid black;
+  box-sizing: border-box;
+}
+
+/* Header common styles */
+.header {
+  padding: 1rem;
+  text-align: center;
+  color: black;
+  background-color: white;
+  border-bottom: 1px solid black;
+}
+
+/* Footer common styles */
+.footer {
+  padding: 1rem;
+  text-align: center;
+  color: black;
+  background-color: white;
+  border-top: 1px solid black;
+  margin-top: auto;
+}
+
+/* Main content area (sidebar + body) */
+.main-content {
+  display: flex;
+  flex: 1;
+  flex-wrap: nowrap;
+}
+
+/* Sidebar specific styles */
+.sidebar {
+  width: 250px;
+  padding: 1rem;
+  color: #333;
+  background-color: white;
+  border-right: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.sidebar h2 {
+  margin-top: 0;
+  color: #555;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: auto;
+}
+
+.sidebar li {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: black;
+  text-align: left;
+  box-shadow: none;
+  border: none;
+  font-weight: normal;
+}
+
+.sidebar li:hover {
+  background-color: #f0f0f0;
+}
+
+.color-option.green { background-color: #c8e6c9; }
+.color-option.yellow { background-color: #fff9c4; }
+.color-option.orange { background-color: #ffe0b2; }
+
+/* Body specific styles */
+.body {
+  flex: 1;
+  padding: 2rem;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.body h2 {
+  text-align: left;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.body .main-image {
+  width: 200px;
+  height: 200px;
+  border: 1px solid black;
+  background-color: lightgray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2em;
+  color: #555;
+  border-radius: 0;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+}
+
+.body p {
+  max-width: 600px;
+  text-align: left;
+  margin-bottom: 2rem;
+  font-size: 1em;
+  color: #444;
+}
+
+/* Squares container */
+.squares-container {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.box {
+  width: 150px;
+  height: 150px;
+  border: 1px solid black;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  background-size: cover;
+  background-position: center;
+  text-shadow: none;
+  box-shadow: none;
+  transition: none;
+  cursor: default;
+  background-color: white;
+}
+
+.box p {
+  font-size: 1em;
+  font-weight: normal;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.box button {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid black;
+  border-radius: 0;
+  background-color: white;
+  color: black;
+  cursor: pointer;
+  font-size: 0.8em;
+}
+
+.box button:hover {
+  background-color: #f0f0f0;
+}
+
+/* Diagram labels */
+.header-label { margin-top: 0.5rem; font-size: 1.2em; }
+.body-label { margin-bottom: 1rem; font-size: 1.2em; align-self: flex-start; }
+.sidebar-label { align-self: flex-start; margin-top: auto; }
+.footer-label { margin-top: 0.5rem; font-size: 1.2em; }
+
+/* ===== Responsive adjustments ===== */
+@media (max-width: 900px) {
+  .main-content {
+    flex-wrap: wrap;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid black;
+  }
+
+  .body {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .body .main-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .squares-container {
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .box {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header, .footer {
+    padding: 0.5rem 1rem;
+  }
+
+  .body p {
+    max-width: 100%;
+    font-size: 0.9em;
+  }
+
+  .body h2 {
+    font-size: 1.2em;
+  }
+
+  .box {
+    width: 100px;
+    height: 100px;
+  }
+
+  .box p {
+    font-size: 0.85em;
+  }
+
+  .box button {
+    font-size: 0.7em;
+    padding: 0.3rem 0.6rem;
+  }
+}
